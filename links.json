@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Unsplash",
+    "desc": "Imagens de alta resolução totalmente gratuitas para qualquer projeto.",
+    "cat": "Design",
+    "url": "https://unsplash.com"
+  },
+  {
+    "title": "DeepL",
+    "desc": "O melhor tradutor do mundo baseado em IA, muito superior ao Google.",
+    "cat": "Utilidades",
+    "url": "https://deepl.com"
+  },
+  {
+    "title": "Remove.bg",
+    "desc": "Remove o fundo de qualquer imagem automaticamente em segundos.",
+    "cat": "IA",
+    "url": "https://remove.bg"
+  },
+  {
+    "title": "Bitly",
+    "desc": "Encurtador de links para deixar as tuas URLs limpas e profissionais.",
+    "cat": "Marketing",
+    "url": "https://bitly.com"
+  }
+]

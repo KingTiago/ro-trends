@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* O resto das cores nós controlamos direto no código do page.tsx */
+body {
+  background-color: #020617; /* Um azul quase preto profissional */
+  color: white;
+}
